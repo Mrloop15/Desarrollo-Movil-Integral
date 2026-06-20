@@ -52,7 +52,7 @@ export default function App() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.phoneFrame}>
-        <Text style={styles.titulo}>Mis Tareas</Text>
+        <Text style={styles.titulo}>Dani</Text>
         <Text style={styles.subtitulo}>SQLite v{version} · {tareas.length} tarea(s)</Text>
 
         <View style={styles.inputRow}>
@@ -107,7 +107,7 @@ const styles = StyleSheet.create({
   tareaRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: "#E2E8F0" },
   checkArea: { flexDirection: "row", alignItems: "center", flex: 1 },
   checkbox: { width: 20, height: 20, borderRadius: 5, borderWidth: 2, borderColor: "#94A3B8", marginRight: 10 },
-  checkboxOn: { backgroundColor: "#2563EB", borderColor: "#2563EB" },
+  checkboxOn: { backgroundColor: "#eb9225", borderColor: "#eb9225" },
   tareaTexto: { fontSize: 15, color: "#1E293B", flexShrink: 1 },
   tareaTextoHecha: { textDecorationLine: "line-through", color: "#94A3B8" },
   eliminar: { color: "#DC2626", fontSize: 13, fontWeight: "600", marginLeft: 12 },
